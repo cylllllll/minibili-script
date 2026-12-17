@@ -1,0 +1,15 @@
+{
+  "name": "名侦探柯南 · 米花档案",
+  "version": 1,
+  "icons": {
+    "home": "https://raw.githubusercontent.com/cylllllll/minibili-script/main/themes/conan/icons/home.png",
+    "dynamic": "https://raw.githubusercontent.com/cylllllll/minibili-script/main/themes/conan/icons/dynamic.png",
+    "category": "https://raw.githubusercontent.com/cylllllll/minibili-script/main/themes/conan/icons/category.png",
+    "history": "https://raw.githubusercontent.com/cylllllll/minibili-script/main/themes/conan/icons/history.png",
+    "favorite": "https://raw.githubusercontent.com/cylllllll/minibili-script/main/themes/conan/icons/favorite.png",
+    "watchLater": "https://raw.githubusercontent.com/cylllllll/minibili-script/main/themes/conan/icons/watchLater.png",
+    "subscription": "https://raw.githubusercontent.com/cylllllll/minibili-script/main/themes/conan/icons/subscription.png",
+    "message": "https://raw.githubusercontent.com/cylllllll/minibili-script/main/themes/conan/icons/message.png",
+    "downloads": "https://raw.githubusercontent.com/cylllllll/minibili-script/main/themes/conan/icons/downloads.png"
+  }
+}
